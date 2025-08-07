@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+*{
+	padding: 0px;
+	margin: 0px;
+  scroll-behavior: smooth;
+}
+.main{
+	height: auto;
+	width: 100%;
+}
+.navbar{
+	height: 100px;
+	width: 100%;
+	background-color:#fdfaf1 ;
+}
+.logo_img_box{
+	height: 100px;
+	width: 50%;
+	float: left;
+
+
+}
+.img{
+	height: 30px;
+	margin-top: 30px;
+	margin-left: 140px;
+
+}	
+.option_menu{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.option_menu ul li{
+  font-family: Ubuntu;
+  list-style-type: none;
+  float: left;
+  display: inline-block;
+  font-size: 15px;
+  margin: 10px;
+  margin-top: 38px;
+  color: #35401f;
+}
+.option_menu ul li:hover{
+	color: #35401f;
+	cursor: pointer;
+}
+.search_bar{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.search_bar button{
+	height:40px;
+	width: 70%;
+	font-size: 15px;
+	background-color:#fdfaf1;
+	border-radius: 90px;
+	margin-top: 29px;
+  border:solid 1px color:#35401f;
+ font-family: Ubuntu;
+}
+.search_bar button:hover{
+	background-color:#5c8707 ;
+	color: white;
+	border: none;
+
+}
+.slider_area{
+	height: 675px;
+	width: 100%;
+	background-image: url(back.jpg);
+	background-size: 100% 100%;	
+}
+.text{
+  font-family: Ubuntu;
+	color:  white;
+	font-size: 19px;
+	padding-top: 210px;
+	padding-left: 212px;
+}
+.text1{
+  color: white;
+  font-family:'Verdana', sans-serif ;
+  font-size: 65px;
+  
+	padding-left: 110px;
+	inline-size: block;
+}
+.button{
+height:46px;
+width: 17%;
+background-color:#5c8707;
+border-radius: 90px;
+margin-top: 30px;
+margin-left: 235px;
+border:none;
+font-family: sans-serif 'arial';
+color: white;
+font-size: 18px;
+padding-top: 8px;
+margin-top: -5px;
+}
+.button:hover{
+  background-color:#fdfaf1 ;
+	color:black;
+	border:solid 1px gray;
+
+}
+.main_second_part{
+	height: 750px;
+	width: 100%;
+	background-color: #fcf9f0;
+}
+.calender_img{
+	height: 750px;
+	width: 50%;
+	float: left;
+}
+.calender_img img{
+	margin-top: 150px;
+	margin-left: 250px;
+	border-radius: 6px;
+	box-shadow: 0px 0px 15px 0px lightgray;
+}
+.information{
+	height: 750px;
+	width: 50%;
+	float: left;
+}
+.information pre{
+	color:#35401f;
+	font-size: 20px;
+	margin-left:160px ;
+	margin-top: 230px;
+	font-family: Ubuntu;
+}
+.information h1{
+	color:#35401f;
+	font-size: 45px;
+	margin-left: 160px;
+	margin-top: 20px;
+	text-align: left;
+	font-family:'Verdana', sans-serif ;
+}
+.information p{
+	color:#35401f;
+	font-size: 16px;
+	margin-left:160px ;
+	margin-right: 120px;
+	margin-top: 30px;
+	font-family:'Verdana', sans-serif ;
+	text-align:justify ;
+}
+
+/*third part*/
+
+.main_third_part{
+	height: 1900px;
+	width: 100%;
+	background-color: #e2e8d8;
+}
+.first_two_card{
+	height: 1100px;
+	width: 100%;
+}
+.first_two_card h3{
+	color:#35401f;
+	font-size: 22px;
+	padding-top: 115px;
+	text-align: center;
+	font-family: Ubuntu;
+}
+.first_two_card h1{
+	color:#35401f;
+	text-align: center;
+	margin-top: 20px;
+	font-size:35px;
+	font-family:'Verdana', sans-serif ;
+}
+.card_A_box{
+	height: 650px;
+	width: 540px;
+	background-color:#fcf9f0;
+	margin-left: 165px;
+	margin-top: 110px;
+	border-radius: 10px;
+	float: left;
+	box-shadow: 0px 0px 10px 0px lightgray;
+}
+.card_a_img{
+	height: 340px;
+	width: 540px;
+	
+}
+.card_a_img img {
+	height: 340px;
+	width: 540px;
+  border-top-left-radius: 10px;   
+  border-top-right-radius: 10px; 
+}
+.card_a_img h2{
+	color: #35401f;
+	font-size: 23px;
+	font-family:'Verdana', sans-serif ;
+	padding-top: 40px;
+	padding-left: 40px;
+} 
+.card_a_img p{
+	color: #35401f ;
+	font-size: 18px;
+	padding-top: 20px;
+  padding-right: 45px;
+  padding-left: 40px;
+}
+.card_a_img button{
+	height:40px;
+	width: 40%;
+	font-size: 15px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 32px;
+	border: none;
+	margin-left: 30px;
+  border:solid 1px color:#35401f;
+ font-family: Ubuntu;
+}
+.card_a_img button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: black;
+	}
+
+.card_B_box{
+	height: 650px;
+	width: 540px;
+	background-color:#fcf9f0;
+	margin-left: 710px;
+	margin-top:-605px;
+	border-radius: 10px;
+	float: left;
+	box-shadow: 0px 0px 10px 0px lightgray;
+}
+/*second two card*/
+.card_C_box{
+	height: 650px;
+	width: 540px;
+	background-color:#fcf9f0;
+	margin-right: 710px;
+	margin-top:150px;
+	border-radius: 10px;
+	float: left;
+	box-shadow: 0px 0px 10px 0px lightgray;
+}
+
+.card_D_box{
+	height: 650px;
+	width: 540px;
+	background-color:#fcf9f0;
+  margin-left: 710px;
+	margin-top:-650px;
+	border-radius: 10px;
+	float: left;
+	box-shadow: 0px 0px 10px 0px lightgray;
+}
+
+
+/*forth_part*/
+
+.forth_part{
+	height: 900px;
+	width: 100%;
+	background-color:#fcf9f0;
+}
+.box_1{
+	height: 900px;
+	width: 50%;
+	float: left;
+}
+.box_1 img{
+	height: 710px;
+	width: 540px;
+	margin-left: 190px;
+  margin-top: 115px;
+  border-radius: 10px;
+}
+.box_2{
+	height: 900;
+	width: 50%;
+	float: left;
+}
+.box_2 h2{
+	font-size: 48px;
+	font-family:'Verdana', sans-serif ;
+	text-align: left;
+	color: #35401f;
+	margin-top: 300px;
+	margin-left: 120px;
+}
+.box_2 p{
+	font-size: 16px;
+	font-family:'Verdana', sans-serif ;
+	color: #35401f;
+	margin-top: 40px;
+	margin-left: 120px;
+	margin-right: 135px;
+  line-height: 30px;
+}
+.box_2 button{
+	height:50px;
+	width: 33%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 32px;
+	border: none;
+	margin-left: 120px;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+
+}
+.box_2 button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: black;
+}
+.footer{
+	height: 570px;
+	width: 100%;
+	background-color: #e2e8d8;
+}
+.footer_logo_part{
+	height: 560px;
+	width: 40%;
+	float: left;
+}
+.footer_logo_part img{
+	height:34px;
+	margin-top: 125px;
+	margin-left: 150px;
+}
+.footer_logo_part h2{
+	font-size: 16px;
+	margin-left:148px;
+	margin-top: 30px;
+	font-family:'Verdana', sans-serif ;
+
+}
+.footer_Company_menu{
+	height: 560px;
+	width: 20%;
+	float: left;
+}
+.footer_Company_menu h1{
+	color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+	margin-left: 20px;
+}
+.footer_Company_menu ul li{
+	color: #35401f;
+	font-size: 18px;
+	padding-top: 20px;
+	list-style-type: none;
+	height: 35px;
+	margin-left: 23px;
+}
+.footer_Company_menu ul li:hover{
+	color: #5c8707;
+	cursor: pointer;
+}
+.footer_Services_menu{
+	height: 560px;
+	width: 20%;
+	float: left;
+}
+.footer_Services_menu h2{
+  color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+}
+.footer_Services_menu ul li:hover{
+	color: #5c8707;
+	cursor: pointer;
+}
+.footer_Services_menu ul li{
+	color: #35401f;
+	list-style-type: none;
+	padding-top: 20px;
+	height: 28px;
+}
+.footer_Address_menu{
+	height: 560px;
+	width: 20%;
+	float: left;
+}
+.footer_Address_menu h2{
+	color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+}
+.footer_Address_menu p{
+	font-size: 16;
+  font-family: Ubuntu;
+	color: #35401f;
+	padding-top: 20px;
+	height: 28px;
+	margin-right: 60px;
+}
+.abc{
+	height: 80px;
+	width: 100%;
+	background-color:#e2e8d8;
+	float: left;
+	border-top:00.35px solid black ;
+}
+.A{
+	height: 80px;
+	width: 50%;
+	float: left;
+}
+.A p{
+	font-size: 14px;
+	margin-left: 250px;
+	margin-top: 28px;
+
+}
+.B{
+	height: 80px;
+	width: 50%;
+	float: left;
+}
+.B img{
+	height: 40px;
+  margin-left: 360px;
+  margin-top: 20px;
+}
+
+
+
+
+
+*/*/*/*/*/*/

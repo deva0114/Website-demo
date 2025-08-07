@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+*{
+	padding: 0px;
+	margin: 0px;
+  scroll-behavior: smooth;
+}
+.main{
+	height: auto;
+	width: 100%;
+}
+.navbar{
+	height: 100px;
+	width: 100%;
+	background-color:#fdfaf1 ;
+}
+.logo_img_box{
+	height: 100px;
+	width: 50%;
+	float: left;
+
+
+}
+.img{
+	height: 30px;
+	margin-top: 30px;
+	margin-left: 140px;
+
+}	
+.option_menu{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.option_menu ul li{
+  font-family: Ubuntu;
+  list-style-type: none;
+  float: left;
+  display: inline-block;
+  font-size: 15px;
+  margin: 10px;
+  margin-top: 38px;
+  color: #35401f;
+}
+.option_menu ul li:hover{
+	color: #35401f;
+	cursor: pointer;
+}
+.search_bar{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.search_bar button{
+	height:40px;
+	width: 70%;
+	font-size: 15px;
+	background-color:#fdfaf1;
+	border-radius: 90px;
+	margin-top: 29px;
+  border:solid 1px color:#35401f;
+ font-family: Ubuntu;
+}
+.search_bar button:hover{
+	background-color:#5c8707 ;
+	color: white;
+	border: none;
+
+}
+/*second part start*/
+
+.contact_first_part{
+	height: 980px;
+	width: 100%;
+	background-image: url(contact_part_back.jpg);
+  background-size: 100% 100%;
+}
+.contact_content{
+	height:980px;
+	width: 50%;
+	float: left;
+}
+.contact_form{
+	height:980px;
+	width: 50%;
+	float: left;
+}
+.text {
+  font-family: Ubuntu;
+	color:  #35401f;
+	font-size: 18px;
+	margin-top: 125px;
+	margin-left: 195px;
+
+}
+.text1{
+	line-height: 60px;
+  color: #35401f;
+  font-family:'Verdana', sans-serif ;
+  font-size: 48px;
+	margin-left: 190px;
+}
+.text2 {
+  font-family: Ubuntu;
+	color:  #35401f;
+	font-size: 16px;
+	margin-top: 35px;
+	margin-left: 195px;
+	line-height: 27px;
+}
+.contact_content i{
+	margin-left: 195px;
+	margin-top: 20px;
+	font-size: 18px;
+	color:  #35401f;
+}
+.contact_content i p{
+	font-family:'Verdana', sans-serif ;
+	margin-left: 30px;
+	margin-top: -13px;
+	font-size: 14px;
+  color:  #35401f;
+  line-height: 5px;
+}
+
+.form_div{
+	height:700px;
+	width: 550px;
+	background-color:#fcf9f0;
+	margin-top: 120px;
+	margin-left: 20px;
+	border-radius: 15px;
+	border: 1px solid gray;
+	float: left;
+}
+.form_div p{
+	font-size: 28px;
+	padding-top: 40px;
+	padding-left: 50px;
+	font-family:'Verdana', sans-serif ;
+	color:#35401f;
+  }
+  .form_div pre{
+  font-size: 16px;
+	padding-top: 40px;
+	padding-left: 50px;
+	font-family:'Verdana', sans-serif ;
+	color:#35401f;
+  }
+.form_div input{
+	height: 48px;
+	width: 85%;
+	margin-left: 40px;
+	border-radius: 6px;
+	border:1px solid  #35401f;
+}
+.form_div textarea{
+	height: 100px;
+	width: 85%;
+  margin-left: 40px;
+  border-radius: 6px;
+  border: 1px solid gray;
+}
+.contact_form button{
+	height:45px;
+	width:85%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 32px;
+	border: none;
+	margin-left: 43px;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+
+}
+.contact_form button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: #35401f;
+}
+.footer{
+	height: 370px;
+	width: 100%;
+	background-color:#e3e9d8;
+	float: left;
+}
+.footer_logo_part{
+	height: 370px;
+	width: 40%;
+	float: left;
+}
+.footer_logo_part img{
+	height:34px;
+	margin-top: 125px;
+	margin-left: 150px;
+}
+.footer_logo_part h2{
+	font-size: 16px;
+	margin-left:148px;
+	margin-top: 30px;
+	font-family:'Verdana', sans-serif ;
+
+}
+.footer_Company_menu{
+	height: 370px;
+	width: 20%;
+	float: left;
+}
+.footer_Company_menu h1{
+	color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+	margin-left: 20px;
+}
+.footer_Company_menu ul li{
+	color: #35401f;
+	font-size: 18px;
+	padding-top: 20px;
+	list-style-type: none;
+	height: 35px;
+	margin-left: 23px;
+}
+.footer_Company_menu ul li:hover{
+	color: #5c8707;
+	cursor: pointer;
+}
+.footer_Services_menu{
+	height: 370px;
+	width: 20%;
+	float: left;
+}
+.footer_Services_menu h2{
+  color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+}
+.footer_Services_menu ul li:hover{
+	color: #5c8707;
+	cursor: pointer;
+}
+.footer_Services_menu ul li{
+	color: #35401f;
+	list-style-type: none;
+	padding-top: 20px;
+	height: 28px;
+}
+.footer_Address_menu{
+	height: 370px;
+	width: 20%;
+	float: left;
+}
+.footer_Address_menu h2{
+	color: #35401f;
+	font-size: 18px;
+	font-family: Ubuntu;
+	margin-top:128px ;
+}
+.footer_Address_menu p{
+	font-size: 16;
+  font-family: Ubuntu;
+	color: #35401f;
+	padding-top: 20px;
+	height: 28px;
+	margin-right: 60px;
+}
+.abc{
+	height: 80px;
+	width: 100%;
+	background-color:#e3e9d8;
+	float: left;
+	border-top:00.35px solid black ;
+}
+.A{
+	height: 80px;
+	width: 50%;
+	float: left;
+}
+.A p{
+	font-size: 14px;
+	margin-left: 250px;
+	margin-top: 28px;
+
+}
+.B{
+	height: 80px;
+	width: 50%;
+	float: left;
+}
+.B img{
+	height: 40px;
+  margin-left: 360px;
+  margin-top: 20px;
+}

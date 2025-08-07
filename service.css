@@ -1,0 +1,417 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+*{
+	padding: 0px;
+	margin: 0px;
+	scroll-behavior: smooth;
+}
+.main_div{
+	height: auto;
+	width: 100%;
+}
+.navbar{
+	height: 100px;
+	width: 100%;
+	background-color:#fdfaf1 ;
+}
+.logo_img_box{
+	height: 100px;
+	width: 50%;
+	float: left;
+
+
+}
+.img{
+	height: 30px;
+	margin-top: 30px;
+	margin-left: 140px;
+
+}	
+.option_menu{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.option_menu ul li{
+  font-family: Ubuntu;
+  list-style-type: none;
+  float: left;
+  display: inline-block;
+  font-size: 15px;
+  margin: 10px;
+  margin-top: 38px;
+  color: #35401f;
+}
+.option_menu ul li:hover{
+	color: #5c8707;
+	cursor: pointer;
+}
+.search_bar{
+	height: 100px;
+	width: 25%;
+	float: left;
+}
+.search_bar button{
+	height:40px;
+	width: 70%;
+	font-size: 15px;
+	background-color:#fdfaf1;
+	border-radius: 90px;
+	margin-top: 29px;
+  border:solid 1px color:#35401f;
+ font-family: Ubuntu;
+}
+.search_bar button:hover{
+	background-color:#5c8707 ;
+	color: white;
+	border: none;
+}
+
+/*second part start*/
+
+.slider_area{
+	height: 680px;
+	width: 100%;
+	float: left;
+	background-image: url(Services.jpg);
+	background-size: 100% 100%;
+}
+.text{
+  font-family: Ubuntu;
+	color:  #35401f;
+	font-size: 18px;
+	padding-top: 190px;
+	padding-left: 208px;
+}
+.text1{
+	line-height: 80px;
+  color: #35401f;
+  font-family:'Verdana', sans-serif ;
+  font-size: 66px;
+  padding-left: 230px;
+  inline-size: block;
+  padding-top: 10px;
+}
+
+/*second part start*/
+.second_part{
+	height: 800px;
+	width: 100%;
+	background-color:#fcf9f0;
+	float: left;
+}
+.box_1{
+	height: 800px;
+	width: 50%;
+	float: left;
+}
+.box_1 h1{
+	font-size: 40px;
+  font-family:'Verdana', sans-serif ;
+  margin-left: 230px;
+  margin-top: 140px;
+  line-height: 52px;
+  color: #35401f;
+}
+.box_1 h2{
+	margin-left: 230px;
+	font-family: Ubuntu;
+	font-size: 18px;
+	margin-top: 25px;
+	color: #35401f;
+}
+.box_1 pre{
+	font-size: 10px;
+  margin-left: 230px;
+  line-height: 10px;
+  padding-top: 20px; 
+}
+.box_1 h3{
+	font-size: 22px;
+	margin-left: 230px;
+	margin-top: 50px;
+	line-height: 20px	;
+	color: #35401f;
+}
+.box_1 p{
+	font-size: 16px;
+	margin-left: 230px;
+	font-family:Ubuntu ;
+	color: #35401f;
+}
+.box_2{
+	height: 800px;
+	width: 50%;
+	float: left;
+}
+
+
+
+.box_1 button{
+	height:50px;
+	width: 33%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 25px;
+	border: none;
+	margin-left: 230px;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+  float: left;
+  margin-bottom: 40px;
+
+}
+.box_1 button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: #35401f;
+}
+
+.box_2 img{
+  height: 570px;
+	width: 510px;
+  margin-top: 135px;
+  border-radius: 20px;
+  margin-left: 50px;
+  margin-right: 100px;
+  float: left;
+
+}
+/*third part*/
+
+.Services_third_part{
+	height: 800px;
+	width: 100%;
+	float: left;
+	background-color:#fcf9f0 ;
+}
+.services_box_1 img{
+	height: 570px;
+	width: 510px;
+  margin-top: 135px;
+  border-radius: 20px;
+  margin-left: 180px;
+  margin-right: 100px;
+  float: left;
+}
+
+
+.services_box_2 h1{
+	font-size: 40px;
+  font-family:'Verdana', sans-serif ;
+  margin-left: 200px;
+  margin-top: 140px;
+  line-height: 52px;
+  color: #35401f;
+}
+.services_box_2 h2{
+	margin-left: 200px;
+	font-family: Ubuntu;
+	font-size: 18px;
+	margin-top: 25px;
+	color: #35401f;
+}
+.services_box_2 pre{
+	font-size: 10px;
+  margin-left: 200px;
+  line-height: 10px;
+  padding-top: 20px; 
+  color: #35401f;
+}
+.services_box_2 h3{
+	font-size: 22px;
+	margin-left: 230px;
+	margin-top: 50px;
+	line-height: 20px	;
+	color: #35401f;
+}
+.services_box_2 p{
+	font-size: 16px;
+	margin-left: 230px;
+	font-family:Ubuntu ;
+	color: #35401f;
+}
+.services_box_2 button{
+	height:53px;
+	width: 18%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 25px;
+	border: none;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+  float: left;
+  margin-bottom: 40px;
+
+}
+.services_box_2 button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: #35401f;
+}
+/*fourth part start*/
+
+.forth_part{
+	height: 800px;
+	width: 100%;
+	background-color:#fcf9f0;
+	float: left;
+}
+.fourth_part_box_1{
+	height: 800px;
+	width: 50%;
+	float: left;
+}
+.fourth_part_box_1 h1{
+	font-size: 40px;
+  font-family:'Verdana', sans-serif ;
+  margin-left: 230px;
+  margin-top: 140px;
+  line-height: 52px;
+  color: #35401f;
+}
+.fourth_part_box_1 h2{
+	margin-left: 230px;
+	font-family: Ubuntu;
+	font-size: 18px;
+	margin-top: 25px;
+	color: #35401f;
+}
+.fourth_part_box_1 pre{
+	font-size: 10px;
+  margin-left: 230px;
+  line-height: 10px;
+  padding-top: 20px; 
+  color: #35401f;
+}
+.fourth_part_box_1 h3{
+	font-size: 22px;
+	margin-left: 230px;
+	margin-top: 50px;
+	line-height: 20px	;
+	color: #35401f;
+}
+.fourth_part_box_1 p{
+	font-size: 16px;
+	margin-left: 230px;
+	font-family:Ubuntu ;
+	color: #35401f;
+}
+.fourth_part_box_1 button{
+	height:50px;
+	width: 33%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 25px;
+	border: none;
+	margin-left: 230px;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+  float: left;
+  margin-bottom: 40px;
+
+}
+.fourth_part_box_1 button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: #35401f;
+}
+
+.box_2 img{
+  height: 570px;
+	width: 510px;
+  margin-top: 135px;
+  border-radius: 20px;
+  margin-left: 50px;
+  margin-right: 100px;
+  float: left;
+
+
+
+/*fifth part start*/
+
+.Services_third_part{
+	height: 800px;
+	width: 100%;
+	float: left;
+	background-color:#fcf9f0 ;
+}
+.services_box_1 img{
+	height: 570px;
+	width: 510px;
+  margin-top: 135px;
+  border-radius: 20px;
+  margin-left: 230px;
+  margin-right: 100px;
+  float: left;
+}
+
+
+.services_box_2 h1{
+	font-size: 40px;
+  font-family:'Verdana', sans-serif ;
+  margin-left: 230px;
+  margin-top: 140px;
+  line-height: 52px;
+  color: #35401f;
+}
+.services_box_2 h2{
+	margin-left: 230px;
+	font-family: Ubuntu;
+	font-size: 18px;
+	margin-top: 25px;
+	color: #35401f;
+}
+.services_box_2 pre{
+	font-size: 10px;
+  margin-left: 230px;
+  line-height: 10px;
+  padding-top: 20px; 
+  color: #35401f;
+}
+.services_box_2 h3{
+	font-size: 22px;
+	margin-left: 230px;
+	margin-top: 50px;
+	line-height: 20px	;
+	color: #35401f;
+}
+.services_box_2 p{
+	font-size: 16px;
+	margin-left: 230px;
+	font-family:Ubuntu ;
+	color: #35401f;
+}
+.services_box_2 button{
+	height:53px;
+	width: 18%;
+	font-size: 16px;
+	color: white;
+	background-color:#5c8707;
+	border-radius: 90px;
+	margin-top: 25px;
+	border: none;
+  border:solid 1px color:#35401f;
+  font-family: Ubuntu;
+  float: left;
+  margin-bottom: 40px;
+
+}
+.services_box_2 button:hover{
+	background-color:#fdfaf1;
+	border:solid 1px #35401f;
+	color: #35401f;
+}
+.services_footer{
+	height: 450px;
+	width: 100%;
+	float: left;
+	background-color: yellow;
+}
